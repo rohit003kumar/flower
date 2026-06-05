@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+
+/* 
+@keyframes truckMove {
+  0% {
+    transform: translateX(100px);
+  }
+  100% {
+    transform: translateX(-100vw);
+  }
+}
+
+.animate-truck {
+  animation: truckMove 9s linear infinite;
+} */
